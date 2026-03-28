@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Calade - Restaurant à Saint-Denis, La Réunion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Navigation principale">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">La Calade</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#notre-histoire">Notre histoire</a></li>
+                <li><a href="#carte">Carte</a></li>
+                <li><a href="#galerie">Galerie</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" aria-label="Section d'accueil">
+            <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweqT_PwF7shKAR0cd3hJyv2b_luE19Gf-dFYQbzpDR5p08RhMf8j54sthFBmIO1Puj597OojMCi1criTbOSZUwwFU0o4nmfUSRda43iBEtOfFL7_Yb5eu2HsJhEaaBZBM1AOpWNx=w1600-h900-k-no" alt="Photo du restaurant La Calade" class="hero-image">
+            <div class="hero-card">
+                <div class="hero-badge">Restaurant créole</div>
+                <h1>La Calade</h1>
+                <p class="hero-subtitle">Cuisine généreuse au cœur de Saint-Denis</p>
+                <div class="hero-ctas">
+                    <a href="#contact" class="btn btn-primary">Réserver</a>
+                    <a href="#carte" class="btn btn-secondary">Voir la carte</a>
+                </div>
+                <div class="hero-rating" aria-label="Avis clients">
+                    <span class="stars">★★★★☆</span>
+                    <span class="rating-text">4.3★ — 256 avis</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Notre Histoire -->
+        <section class="notre-histoire" id="notre-histoire" aria-labelledby="histoire-title">
+            <div class="container">
+                <h2 id="histoire-title">Notre histoire</h2>
+                <div class="histoire-content">
+                    <div class="histoire-card photo-card">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwerbngHQg27NMb8rwu_BbhT2mlTXhcTxSnM8QbnhukDH9tsMYZa8S7hM-QQVkqpHAotGPUu52aGACx6s7TOM6mPc2v9SD1kOUlE8E2uvl5OLm001ZXLTXZh0nIuE88sNgl_Nl7wx7w=w800-h600-k-no" alt="Intérieur du restaurant">
+                    </div>
+                    <div class="histoire-card text-card">
+                        <p>Restaurant convivial et chaleureux au cœur de Saint-Denis, La Calade propose une cuisine généreuse mêlant spécialités créoles et plats métropolitains. Avec 256 avis et une note de 4.3★, c'est une adresse incontournable de la Rue Pasteur.</p>
+                        <p>Notre équipe passionnée vous accueille dans une ambiance authentique pour partager les saveurs de La Réunion. Chaque plat est préparé avec soin et respect des traditions culinaires locales.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- La Carte -->
+        <section class="carte" id="carte" aria-labelledby="carte-title">
+            <div class="container">
+                <h2 id="carte-title">Notre carte</h2>
+                <div class="carte-tabs" role="tablist">
+                    <button class="carte-tab active" data-tab="entrees" role="tab" aria-selected="true">Entrées</button>
+                    <button class="carte-tab" data-tab="plats" role="tab" aria-selected="false">Plats</button>
+                    <button class="carte-tab" data-tab="desserts" role="tab" aria-selected="false">Desserts</button>
+                </div>
+                <div class="carte-content">
+                    <div class="carte-items active" id="entrees" role="tabpanel">
+                        <div class="carte-item">
+                            <h3>Salade gourmande</h3>
+                            <p>Salade fraîche avec fruits tropicaux et vinaigrette maison</p>
+                            <span class="prix">8,50€</span>
+                        </div>
+                        <div class="carte-item">
+                            <h3>Entrée créole</h3>
+                            <p>Assortiment de saveurs locales</p>
+                            <span class="prix">9,00€</span>
+                        </div>
+                        <div class="carte-item">
+                            <h3>Soupe à coco</h3>
+                            <p>Soupe traditionnelle réunionnaise</p>
+                            <span class="prix">7,50€</span>
+                        </div>
+                    </div>
+                    <div class="carte-items" id="plats" role="tabpanel">
+                        <div class="carte-item">
+                            <h3>Plat créole du jour</h3>
+                            <p>Spécialité locale en fonction du jour</p>
+                            <span class="prix">15,50€</span>
+                        </div>
+                        <div class="carte-item">
+                            <h3>Grillades & viandes</h3>
+                            <p>Viandes grillées à la perfection</p>
+                            <span class="prix">16,00€</span>
+                        </div>
+                        <div class="carte-item">
+                            <h3>Poisson du marché</h3>
+                            <p>Poisson frais cuisiné selon saison</p>
+                            <span class="prix">17,50€</span>
+                        </div>
+                    </div>
+                    <div class="carte-items" id="desserts" role="tabpanel">
+                        <div class="carte-item">
+                            <h3>Dessert maison</h3>
+                            <p>Délice sucré préparé chaque jour</p>
+                            <span class="prix">6,50€</span>
+                        </div>
+                        <div class="carte-item">
+                            <h3>Fruits tropicaux</h3>
+                            <p>Sélection de fruits frais de saison</p>
+                            <span class="prix">5,50€</span>
+                        </div>
+                        <div class="carte-item">
+                            <h3>Gâteau créole</h3>
+                            <p>Pâtisserie traditionnelle réunionnaise</p>
+                            <span class="prix">6,00€</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galerie -->
+        <section class="galerie" id="galerie" aria-labelledby="galerie-title">
+            <div class="container">
+                <h2 id="galerie-title">Galerie</h2>
+                <div class="galerie-grid">
+                    <div class="polaroid">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweq3tFQ8UW4PIIVROf-c3TTYp5DIKSm7cobAyc7zqKzSrOoKX8YKj70dkqw48kfb_P3LpME7Zf2h9UYHYod6nHbYlIzAlSA-_jEqbEa6cPv2Oe8sWYSvlHgo-x-FpB2ixvWUk7DclQ=w800-h600-k-no" alt="Photo de la galerie">
+                        <p class="polaroid-caption">Ambiance</p>
+                    </div>
+                    <div class="polaroid">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweqphM_ziW6aNbyZSVGhQzFEu7BUVy96F_UoH3crFpouskeSYJ8F54xnkfEFB1x1NnijVkxhThElSwJREYeYMk8w9z59DWHhAq9cFeeW_wODayurUYb6sUgemPhAEA7XrCUlEa98GLVvVTIa=w800-h600-k-no" alt="Photo de la galerie">
+                        <p class="polaroid-caption">Cuisine</p>
+                    </div>
+                    <div class="polaroid">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweraIWz4_ZwALxnqA60ZFVn6xPqix3FqjpWvxOMqAZzMLzdKGr9gi6Oiu5J9O6T-nHq57snebRuS3Ex1_T7QwCCqmhp3gSAtNoI9ObicPjJBfg1lYz1YSKnFFyGqBGGkOLj4-_8MuQ=w800-h600-k-no" alt="Photo de la galerie">
+                        <p class="polaroid-caption">Détails</p>
+                    </div>
+                    <div class="polaroid">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweoNq4PYZS2Nd4IZLH18RxXKaw2V3ArzJhOOFCPHsnmZlchj_PdIr2yMrpbTih-NyFDguR1B1OhCyRM7FtSjqV1fQk-l6j6sF-h01BFl3OoRn_-boduqZHEU59n5fmGalakoM55qwkgpYVH7=w800-h600-k-no" alt="Photo de la galerie">
+                        <p class="polaroid-caption">Service</p>
+                    </div>
+                    <div class="polaroid">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweoi5xjgGos5xG1roAnpvIYyRCay8AsQpedjhVTkz5BtVDZjsIpQ2MhzTp9aYFjrxKgXR-ql1Us5z_Eqk99Z7j8eLhG4hdY036uXMzQ-anH17ZFD64s-z6aZ8L47Mw5-1sBFunyg=w800-h600-k-no" alt="Photo de la galerie">
+                        <p class="polaroid-caption">Terrasse</p>
+                    </div>
+                    <div class="polaroid">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweq_XE94TSgUJ_ULLWaLkMEcekmf_mb-WVJZBvcqeKu8cz3xfvDnjXAQbJ41dL1bJmEnjdXPGsdhGFqx-Ps3TOvtMehb3PjYQ62Jwz_3KmkTZ0GTylbYOJw30uMLBlSD7lt_5LI=w800-h600-k-no" alt="Photo de la galerie">
+                        <p class="polaroid-caption">Saveurs</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Horaires -->
+        <section class="horaires" id="horaires" aria-labelledby="horaires-title">
+            <div class="horaires-card">
+                <h2 id="horaires-title">Nos horaires</h2>
+                <svg class="clock-icon" viewBox="0 0 24 24" width="48" height="48">
+                    <circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="2"/>
+                    <line x1="12" y1="6" x2="12" y2="12" stroke="currentColor" stroke-width="2"/>
+                    <line x1="12" y1="12" x2="16" y2="16" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                <div class="horaires-list">
+                    <div class="horaire-item">
+                        <span class="jour">Lundi</span>
+                        <span class="heures">11h - 22h</span>
+                    </div>
+                    <div class="horaire-item">
+                        <span class="jour">Mardi</span>
+                        <span class="heures">11h - 22h</span>
+                    </div>
+                    <div class="horaire-item">
+                        <span class="jour">Mercredi</span>
+                        <span class="heures">11h - 22h</span>
+                    </div>
+                    <div class="horaire-item">
+                        <span class="jour">Jeudi</span>
+                        <span class="heures">11h - 22h</span>
+                    </div>
+                    <div class="horaire-item">
+                        <span class="jour">Vendredi</span>
+                        <span class="heures">11h - 23h</span>
+                    </div>
+                    <div class="horaire-item">
+                        <span class="jour">Samedi</span>
+                        <span class="heures">11h - 23h</span>
+                    </div>
+                    <div class="horaire-item">
+                        <span class="jour">Dimanche</span>
+                        <span class="heures">11h - 22h</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Localisation -->
+        <section class="localisation" id="localisation" aria-labelledby="localisation-title">
+            <div class="container">
+                <h2 id="localisation-title">Nous trouver</h2>
+                <div class="localisation-content">
+                    <div class="map-frame">
+                        <iframe src="https://www.google.com/maps?q=La+Calade+88+Rue+Pasteur+Saint-Denis+97400+La+Réunion&output=embed" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="adresse-stamp">
+                        <p class="stamp-label">ADRESSE</p>
+                        <p class="stamp-address">88 Rue Pasteur</p>
+                        <p class="stamp-city">97400 Saint-Denis, La Réunion</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact" id="contact" aria-labelledby="contact-title">
+            <div class="container">
+                <h2 id="contact-title">Contactez-nous</h2>
+                <form class="contact-form" action="https://formspree.io/f/xpznqwby" method="POST" aria-label="Formulaire de contact">
+                    <input type="hidden" name="_subject" value="Nouvelle réservation — La Calade Saint-Denis">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Nom</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone" class="form-label">Téléphone</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea id="message" name="message" rows="5"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Envoyer</button>
+                </form>
+                <p class="contact-phone">Appelez-nous: <strong>+262 262 20 32 32</strong></p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-stamp">
+                <p><strong>La Calade</strong></p>
+                <p>Saint-Denis, La Réunion</p>
+            </div>
+            <div class="footer-credit">
+                <p><small>© 2026 La Calade. Créé par <a href="https://lynopi.re">Lynopi</a></small></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Tabs interactivity
+        const tabs = document.querySelectorAll('.carte-tab');
+        const tabPanels = document.querySelectorAll('.carte-items');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                const targetTab = tab.getAttribute('data-tab');
+
+                // Remove active class from all tabs and panels
+                tabs.forEach(t => {
+                    t.classList.remove('active');
+                    t.setAttribute('aria-selected', 'false');
+                });
+                tabPanels.forEach(panel => panel.classList.remove('active'));
+
+                // Add active class to clicked tab and corresponding panel
+                tab.classList.add('active');
+                tab.setAttribute('aria-selected', 'true');
+                document.getElementById(targetTab).classList.add('active');
+            });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
